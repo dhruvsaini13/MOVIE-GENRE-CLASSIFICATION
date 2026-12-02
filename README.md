@@ -33,9 +33,8 @@ A multi-label text classification project that predicts a movie's genre(s) from 
 (See notebook for full classification report and per-genre F1 visualization.)
 
 ## 🚀 How to Run
-1. Open `Movie_Genre_Classification.ipynb` in Google Colab
-2. Upload your `kaggle.json` API key when prompted
-3. Run all cells sequentially
+1. pip install requirements.txt
+2. streamlit run app.py
 
 ## 📷 Sample Visualizations
 - Genre frequency distribution
